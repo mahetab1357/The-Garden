@@ -14,7 +14,7 @@ Made by **Mahetab Shaikh**
 You need **Node.js 18+** (https://nodejs.org).
 
 ```bash
-cd her-garden
+cd The-Garden
 npm install
 npm run dev
 ```
